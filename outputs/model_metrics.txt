@@ -1,0 +1,39 @@
+=========================================================
+            HOUSE PRICE PREDICTION - MODEL METRICS       
+=========================================================
+
+Mean Absolute Error (MAE)      : $18,314.56
+Mean Squared Error (MSE)        : 615,781,733.08
+Root Mean Squared Error (RMSE)  : $24,814.95
+R-squared Score (R²)            : 0.9801 (98.01%)
+
+---------------------------------------------------------
+                METRIC EXPLANATIONS                      
+---------------------------------------------------------
+1. Mean Absolute Error (MAE):
+   - Formula: (1/n) * Σ |y_true - y_pred|
+   - Meaning: The average absolute difference between the actual and predicted values.
+   - Interpretation: On average, our model's predictions deviate from the true prices by
+     about $18,314.56. Lower values are better.
+
+2. Mean Squared Error (MSE):
+   - Formula: (1/n) * Σ (y_true - y_pred)²
+   - Meaning: The average of the squared differences between actual and predicted values.
+   - Interpretation: Penalizes larger errors more heavily due to the squaring effect.
+     Useful for debugging large outliers. Lower values are better.
+
+3. Root Mean Squared Error (RMSE):
+   - Formula: √MSE
+   - Meaning: The square root of the Mean Squared Error, converting the metric back to dollars.
+   - Interpretation: Represents the standard deviation of the residuals. On average,
+     predictions deviate by $24,814.95. Lower values are better.
+
+4. R-squared (R²) Score (Coefficient of Determination):
+   - Formula: 1 - (SS_res / SS_tot)
+   - Meaning: The proportion of the variance in the dependent variable that is predictable
+     from the independent variables.
+   - Interpretation: A value of 0.9801 means that approximately 98.01%
+     of the variation in house prices can be explained by square footage, bedrooms,
+     and bathrooms. Closer to 1.0 (100%) is better.
+
+=========================================================
